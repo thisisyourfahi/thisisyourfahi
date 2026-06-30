@@ -12,16 +12,16 @@ I enjoy building modern web applications with Next.js and solving algorithmic pr
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently building **full-stack web applications**
-- 🌱 Learning **System Design, Backend Development, and Cloud Technologies**
-- 💡 Interested in **Web Development, Software Engineering, and Competitive Programming**
-- 📚 Constantly learning and exploring new technologies
-- 📫 Reach me at **fahiyanofficial@gmail.com**
-- ⚡ Fun fact: **I have a dual monitor setup just to make debugging less painful.**
+- Currently building **full-stack web applications**
+- Learning **System Design, Backend Development, and Cloud Technologies**
+- Interested in **Web Development, Software Engineering, and Competitive Programming**
+- Constantly learning and exploring new technologies
+- Reach me at **fahiyanofficial@gmail.com**
+- Fun fact: **I have a dual monitor setup just to make debugging less painful.**
 
 ---
 
-### 🌐 Connect with Me
+### Connect with Me
 
 <p align="left">
 <a href="https://linkedin.com/in/fahiyan-shah-chand" target="_blank">
@@ -47,7 +47,7 @@ I enjoy building modern web applications with Next.js and solving algorithmic pr
 
 ---
 
-### 🛠 Tech Stack
+### Tech Stack
 
 #### Languages
 
@@ -75,7 +75,7 @@ I enjoy building modern web applications with Next.js and solving algorithmic pr
 
 ---
 
-### 🚀 Current Focus
+### Current Focus
 
 - Building scalable full-stack applications
 - Improving problem-solving skills
@@ -83,7 +83,7 @@ I enjoy building modern web applications with Next.js and solving algorithmic pr
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=thisisyourfahi&theme=github-dark&hide_border=true" />
