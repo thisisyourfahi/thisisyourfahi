@@ -1,23 +1,23 @@
-<h1 align="center">Hi 👋, I'm Fahiyan Shah</h1>
+<h1 align="center">Hi, I'm Fahiyan Shah</h1>
 
 <h3 align="center">
 Full Stack Developer • CSE Student • Competitive Programmer
 </h3>
 
 <p align="center">
-I enjoy building modern web applications with Next.js and solving algorithmic problems.
+I love building modern web applications with Next.js and solving algorithmic problems.
 </p>
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
 - Currently building **full-stack web applications**
 - Learning **System Design, Backend Development, and Cloud Technologies**
 - Interested in **Web Development, Software Engineering, and Competitive Programming**
 - Constantly learning and exploring new technologies
 - Reach me at **fahiyanofficial@gmail.com**
-- Fun fact: **I have a dual monitor setup just to make debugging less painful.**
+- Fun fact: **I have dual monitor setup**
 
 ---
 
