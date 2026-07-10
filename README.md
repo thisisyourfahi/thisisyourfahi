@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Fahiyan Shah</h1>
 
 <h3 align="center">
-Full Stack Developer • CSE Student • Competitive Programmer
+MERN Stack Developer • CSE Student • Competitive Programmer
 </h3>
 
 <p align="center">
