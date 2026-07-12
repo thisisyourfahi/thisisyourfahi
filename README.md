@@ -12,7 +12,7 @@ I love building modern web applications with Next.js and solving algorithmic pro
 
 ### About Me
 
-- Currently building **full-stack web applications**
+- Currently building **MERN Stack web applications**
 - Learning **System Design, Backend Development, and Cloud Technologies**
 - Interested in **Web Development, Software Engineering, and Competitive Programming**
 - Constantly learning and exploring new technologies
@@ -28,7 +28,7 @@ I love building modern web applications with Next.js and solving algorithmic pro
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
 </a>
 
-<a href="https://www.youtube.com/c/thisisyourfahi" target="_blank">
+<a href="https://www.youtube.com/@thisisyourfahi" target="_blank">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" height="30" width="40" />
 </a>
 
