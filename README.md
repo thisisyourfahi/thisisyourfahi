@@ -52,7 +52,6 @@ I build web apps, I'm getting into data and machine learning, and I make YouTube
 
 | Project | What it is | Built with |
 |---|---|---|
-| **ArtHub** | Digital art marketplace with separate dashboards for users, artists and admins, plus AI-powered features | Next.js, Tailwind CSS, shadcn/ui, Express, MongoDB, Better Auth, Claude API |
 | **[CampusVault (Metro Archive)](https://github.com/fah20im04/Metro-Archive)** | University resource hub for notes, past papers and faculty reviews. Team project, I worked on the frontend | Next.js, React, TypeScript, Tailwind CSS, MongoDB |
 | **[SOLID Principles in Java](https://github.com/thisisyourfahi/solid)** | Each SOLID principle as a before/after Java example, with a plain-English explainer and a real-life analogy | Java |
 
