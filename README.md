@@ -29,7 +29,7 @@ I build web apps, I'm getting into data and machine learning, and I make YouTube
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
 </a>
 
-<a href="https://www.youtube.com/@thisisyourfahi" target="_blank">
+<a href="https://www.youtube.com/@fahicodes" target="_blank">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" height="30" width="40" />
 </a>
 
@@ -113,8 +113,8 @@ Currently learning the data side of things in Python:
 
 I like learning something and then explaining it simply, so I started making videos about it.
 
-- **Fahi Codes**: web dev and educational explainers
-- **FExplains**: animated whiteboard explainers
+- **[Fahi Codes](https://www.youtube.com/@fahicodes)**: web dev and educational explainers
+- **[FExplains](https://www.youtube.com/@FExplains)**: animated whiteboard explainers
 
 Some of what I make: pandas tutorial Shorts, algorithm explainers like KNN, whiteboard videos like *AI vs AGI vs ASI*, and animated Shorts.
 
