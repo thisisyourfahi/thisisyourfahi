@@ -43,6 +43,10 @@ I build web apps, I'm getting into data and machine learning, and I make YouTube
 <a href="https://www.hackerrank.com/thisisyourfahi" target="_blank">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" height="30" width="40" />
 </a>
+
+<a href="https://www.goodreads.com/user/show/179942030-fahiyan-shah" target="_blank">
+<img src="assets/goodreads.svg" height="30" width="40" />
+</a>
 </p>
 
 ---
