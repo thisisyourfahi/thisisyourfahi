@@ -29,7 +29,7 @@ I build web apps, I'm getting into data and machine learning, and I make YouTube
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
 </a>
 
-<a href="https://www.youtube.com/@fahicodes" target="_blank">
+<a href="https://www.youtube.com/@thisisyourfahi" target="_blank">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" height="30" width="40" />
 </a>
 
@@ -114,6 +114,7 @@ I like learning something and then explaining it simply, so I started making vid
 
 - **[Fahi Codes](https://www.youtube.com/@fahicodes)**: web dev and educational explainers
 - **[FExplains](https://www.youtube.com/@FExplains)**: animated whiteboard explainers
+- **[thisisyourfahi](https://www.youtube.com/@thisisyourfahi)**: my personal channel
 
 Some of what I make: pandas tutorial Shorts, algorithm explainers like KNN, whiteboard videos like *AI vs AGI vs ASI*, and animated Shorts.
 
@@ -123,7 +124,7 @@ Some of what I make: pandas tutorial Shorts, algorithm explainers like KNN, whit
 
 - Building scalable full-stack applications
 - Going deeper into machine learning: pipelines, model training and evaluation
-- Making more videos and growing both channels
+- Making more videos and growing my channels
 - Learning software architecture and system design
 - Improving problem-solving skills
 
