@@ -1,23 +1,24 @@
 <h1 align="center">Hi, I'm Fahiyan Shah</h1>
 
 <h3 align="center">
-MERN Stack Developer • CSE Student • Competitive Programmer
+Full-Stack Web Developer • CSE Student • Competitive Programmer
 </h3>
 
 <p align="center">
-I love building modern web applications with Next.js and solving algorithmic problems.
+I build web apps, I'm getting into data and machine learning, and I make YouTube videos teaching what I learn.
 </p>
 
 ---
 
 ### About Me
 
-- Currently building **MERN Stack web applications**
-- Learning **System Design, Backend Development, and Cloud Technologies**
-- Interested in **Web Development, Software Engineering, and Competitive Programming**
-- Constantly learning and exploring new technologies
+- Building full-stack web apps with **Next.js, React, Node.js and MongoDB**
+- Learning **data analysis and machine learning** in Python
+- Making **educational videos** on YouTube: coding tutorials, algorithm explainers and animated whiteboard videos
+- Studying **software design, theory of computation and AI** as part of my CSE degree
+- Big **reader**, there's always a book on the go
 - Reach me at **fahiyanofficial@gmail.com**
-- Fun fact: **I have dual monitor setup**
+- Fun fact: **I have a dual monitor setup**
 
 ---
 
@@ -47,6 +48,17 @@ I love building modern web applications with Next.js and solving algorithmic pro
 
 ---
 
+### Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[CampusVault (Metro Archive)](https://github.com/fah20im04/Metro-Archive)** | University resource hub for notes, past papers and faculty reviews. Team project, I worked on the frontend | Next.js, React, TypeScript, Tailwind CSS, MongoDB |
+| **[SOLID Principles in Java](https://github.com/thisisyourfahi/solid)** | Each SOLID principle as a before/after Java example, with a plain-English explainer and a real-life analogy | Java |
+
+**Coming soon:** MU What's Left, a site where each batch can see its pending assignments, quizzes and exams with live countdowns.
+
+---
+
 ### Tech Stack
 
 #### Languages
@@ -70,23 +82,58 @@ I love building modern web applications with Next.js and solving algorithmic pro
 #### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
 </p>
+
+---
+
+### Data & Machine Learning
+
+Currently learning the data side of things in Python:
+
+- **EDA and preprocessing**: cleaning, imputation, outlier handling, encoding, scaling and feature engineering on real datasets
+- **Visualization**: plotting distributions, relationships and trends with matplotlib and seaborn
+- **Kaggle**: bike-sharing demand notebook (AI Lab team project)
+- **Next up**: feature selection, end-to-end pipelines, model training and evaluation
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+</p>
+
+---
+
+### Content & Teaching
+
+I like learning something and then explaining it simply, so I started making videos about it.
+
+- **[Fahi Codes](https://www.youtube.com/@fahicodes)**: web dev and educational explainers
+- **[FExplains](https://www.youtube.com/@FExplains)**: animated whiteboard explainers
+- **[thisisyourfahi](https://www.youtube.com/@thisisyourfahi)**: my personal channel
+
+Some of what I make: pandas tutorial Shorts, algorithm explainers like KNN, whiteboard videos like *AI vs AGI vs ASI*, and animated Shorts.
 
 ---
 
 ### Current Focus
 
 - Building scalable full-stack applications
-- Improving problem-solving skills
+- Going deeper into machine learning: pipelines, model training and evaluation
+- Making more videos and growing my channels
 - Learning software architecture and system design
+- Improving problem-solving skills
 
 ---
 
 ### GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=thisisyourfahi&theme=github-dark&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=thisisyourfahi&theme=github-dark&hide_border=true" />
 </p>
 
 <p align="center">
