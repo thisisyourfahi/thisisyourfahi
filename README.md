@@ -15,8 +15,7 @@ I build web apps, I'm getting into data and machine learning, and I make YouTube
 - Building full-stack web apps with **Next.js, React, Node.js and MongoDB**
 - Learning **data analysis and machine learning** in Python
 - Making **educational videos** on YouTube: coding tutorials, algorithm explainers and animated whiteboard videos
-- Studying **software design, theory of computation and AI** as part of my CSE degree
-- Big **reader**, there's always a book on the go
+- A **reader**, there's always a book on the go
 - Reach me at **fahiyanofficial@gmail.com**
 - Fun fact: **I have a dual monitor setup**
 
@@ -93,8 +92,7 @@ Currently learning the data side of things in Python:
 
 - **EDA and preprocessing**: cleaning, imputation, outlier handling, encoding, scaling and feature engineering on real datasets
 - **Visualization**: plotting distributions, relationships and trends with matplotlib and seaborn
-- **Kaggle**: bike-sharing demand notebook (AI Lab team project)
-- **Next up**: feature selection, end-to-end pipelines, model training and evaluation
+- **Next up**: end-to-end pipelines, model training and evaluation
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -126,7 +124,6 @@ Some of what I make: pandas tutorial Shorts, algorithm explainers like KNN, whit
 - Going deeper into machine learning: pipelines, model training and evaluation
 - Making more videos and growing my channels
 - Learning software architecture and system design
-- Improving problem-solving skills
 
 ---
 
