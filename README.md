@@ -16,6 +16,7 @@ I build web apps, I'm getting into data and machine learning, and I make YouTube
 - Learning **data analysis and machine learning** in Python
 - Making **educational videos** on YouTube: coding tutorials, algorithm explainers and animated whiteboard videos
 - Studying **software design, theory of computation and AI** as part of my CSE degree
+- Big **reader**, there's always a book on the go
 - Reach me at **fahiyanofficial@gmail.com**
 - Fun fact: **I have a dual monitor setup**
 
