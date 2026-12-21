@@ -5,7 +5,7 @@ MERN Stack Developer • CSE Student • Competitive Programmer
 </h3>
 
 <p align="center">
-I love building modern web applications with Next.js and solving algorithmic problems.
+I love building full-stack web apps with the MERN stack and Next.js, and solving algorithmic problems.
 </p>
 
 ---
@@ -17,7 +17,7 @@ I love building modern web applications with Next.js and solving algorithmic pro
 - Interested in **Web Development, Software Engineering, and Competitive Programming**
 - Constantly learning and exploring new technologies
 - Reach me at **fahiyanofficial@gmail.com**
-- Fun fact: **I have dual monitor setup**
+- Fun fact: **I have a dual monitor setup**
 
 ---
 
@@ -86,7 +86,7 @@ I love building modern web applications with Next.js and solving algorithmic pro
 ### GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=thisisyourfahi&theme=github-dark&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=thisisyourfahi&theme=github-dark&hide_border=true" />
 </p>
 
 <p align="center">
