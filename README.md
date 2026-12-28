@@ -17,7 +17,6 @@ I build web apps, I'm getting into data and machine learning, and I make YouTube
 - Making **educational videos** on YouTube: coding tutorials, algorithm explainers and animated whiteboard videos
 - A **reader**, there's always a book on the go
 - Reach me at **fahiyanofficial@gmail.com**
-- Fun fact: **I have a dual monitor setup**
 
 ---
 
