@@ -119,6 +119,13 @@ I like learning something and then explaining it simply, so I started making vid
 
 Some of what I make: pandas tutorial Shorts, algorithm explainers like KNN, whiteboard videos like *AI vs AGI vs ASI*, and animated Shorts.
 
+#### Playlists
+
+Course playlists I've made so far:
+
+- **[Artificial Intelligence Theory](https://www.youtube.com/playlist?list=PLcchMFbplUoM)**
+- **[Theory of Computation](https://www.youtube.com/playlist?list=PLWRX5L-GLVE8)**
+
 ---
 
 ### Current Focus
